@@ -1,0 +1,265 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="fr"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Cuarnens Cleaning Services&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="description" content="Lavage auto à Cuarnens (Vaud) — Cuarnens Cleaning Services." /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="icon" type="image/png" href="./assets/logo.png"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root{ --bg:#0b0b0b; --text:#f5f5f5; --muted:#b8c7cc; --accent:#19a794; --panel:#121212; --shadow:rgba(0,0,0,.5); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>*{box-sizing:border-box}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>html,body{height:100%;margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>a{color:inherit}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stage{position:fixed;inset:0;overflow:hidden}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.55)}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.content{position:relative;z-index:10;height:100%;width:100%;display:flex;align-items:center;justify-content:center;padding:24px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card{max-width:min(1100px,92vw);max-height:88vh;overflow:auto;background:rgba(18,18,18,.88);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.08);border-radius:18px;box-shadow:0 10px 30px var(--shadow);padding:28px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hidden{display:none}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.menu-btn{position:fixed;top:18px;left:18px;z-index:30;display:flex;align-items:center;gap:10px;padding:8px 10px;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.15);border-radius:12px;cursor:pointer}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.menu-btn img{height:22px;width:auto;display:block}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.menu-btn span{font-weight:600}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.sidebar{position:fixed;inset:0 auto 0 0;width:320px;max-width:86vw;background:var(--panel);transform:translateX(-100%);transition:transform .3s ease;z-index:25;border-right:1px solid rgba(255,255,255,.08);box-shadow:10px 0 24px var(--shadow)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.sidebar.open{transform:none}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.sidebar header{padding:18px 18px 8px;font-weight:700;letter-spacing:.08em;color:var(--muted)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav{display:flex;flex-direction:column;padding:6px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav button,.nav a{appearance:none;border:0;background:transparent;color:var(--text);text-align:left;padding:12px 14px;border-radius:12px;cursor:pointer;font-size:16px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav button:hover,.nav a:hover{background:rgba(255,255,255,.06)}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.subsidebar{position:fixed;top:0;left:320px;bottom:0;width:280px;max-width:70vw;background:#151515;border-right:1px solid rgba(255,255,255,.08);transform:translateX(-100%);transition:transform .3s ease;z-index:24;box-shadow:10px 0 24px var(--shadow)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.subsidebar.open{transform:none}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.subsidebar header{padding:18px 18px 8px;font-weight:700;letter-spacing:.08em;color:var(--muted)}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid img{width:100%;height:180px;object-fit:cover;border-radius:14px;border:1px solid rgba(255,255,255,.08)}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1,h2,h3{margin:.2em 0 .6em}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1{font-size:28px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h2{font-size:22px;color:var(--muted);font-weight:700}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand{display:flex;align-items:center;gap:16px;margin-bottom:16px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand img{height:72px;width:72px;object-fit:cover;border-radius:12px;border:1px solid rgba(255,255,255,.08)}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.prices{margin-top:12px;padding:14px;border-radius:12px;background:rgba(25,167,148,.08);border:1px solid rgba(25,167,148,.25)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.prices ul{margin:8px 0 0 18px}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.field{display:flex;flex-direction:column;gap:6px;margin:10px 0}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.field input,.field select{padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:#111;color:var(--text)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn{display:inline-block;padding:12px 16px;border-radius:12px;background:var(--accent);color:#071d19;border:0;font-weight:700;cursor:pointer}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.thumb{display:flex;align-items:center;gap:10px;padding:10px;border:1px solid rgba(255,255,255,.08);border-radius:12px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.thumb img{height:56px;width:90px;object-fit:cover;border-radius:8px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.thumb span{font-weight:600}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.video-box{width:min(100%,900px)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.video-box video{width:100%;height:auto;border-radius:16px;border:1px solid rgba(255,255,255,.1)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.footer-note{margin-top:10px;color:var(--muted);font-size:13px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Bouton Menu --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="menu-btn" id="menuBtn" title="Ouvrir le menu"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="./assets/menu.png" alt="Menu"/&gt;&lt;span&gt;Menu&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Barre latérale --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;aside class="sidebar" id="sidebar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header&gt;NAVIGATION&lt;/header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;nav class="nav"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button id="openModels"&gt;Nos Modèles ▸&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button data-section="story"&gt;Notre Histoire&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button data-section="services"&gt;Nos Services&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button data-section="plans"&gt;Nos Formules&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button data-section="booking"&gt;Réservation&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button data-section="shop"&gt;Shop&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/aside&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Sous-menu modèles --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;aside class="subsidebar" id="subModels"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header&gt;NOS MODÈLES&lt;/header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;nav class="nav"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="thumb" data-section="model-rs3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;img src="./assets/audi-rs3.png" alt="Audi RS3"/&gt;&lt;span&gt;Audi RS3&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="thumb" data-section="model-rs6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;img src="./assets/audi-rs6.png" alt="Audi RS6"/&gt;&lt;span&gt;Audi RS6&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/aside&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Vidéo de fond + conteneur --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="stage"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;video id="bgVideo" autoplay muted loop playsinline&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;source src="./assets/video-base.mp4" type="video/mp4" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/video&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;section class="card hidden" id="sectionContainer"&gt;&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const sidebar = document.getElementById('sidebar');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const subModels = document.getElementById('subModels');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const menuBtn = document.getElementById('menuBtn');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const container = document.getElementById('sectionContainer');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const openSidebar = ()=&gt; sidebar.classList.add('open');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const toggleSidebar = ()=&gt; sidebar.classList.toggle('open');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const openSub = ()=&gt; subModels.classList.add('open');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>menuBtn.addEventListener('click', ()=&gt;{ toggleSidebar(); if(!sidebar.classList.contains('open')) subModels.classList.remove('open'); });</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('openModels').addEventListener('click', ()=&gt;{ openSidebar(); openSub(); showSection('models-intro'); });</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>sidebar.querySelectorAll('[data-section]').forEach(btn=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>btn.addEventListener('click', ()=&gt;{ showSection(btn.dataset.section); subModels.classList.remove('open'); });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>subModels.querySelectorAll('[data-section]').forEach(btn=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>btn.addEventListener('click', ()=&gt;{ showSection(btn.dataset.section); });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showSection(id){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>container.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>container.innerHTML = sections[id] ? sections[id]() : '&lt;p&gt;Section introuvable.&lt;/p&gt;';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>openSidebar();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const storyText = `</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="brand"&gt;&lt;img src="./assets/logo.png" alt="Logo"/&gt;&lt;div&gt;&lt;h1&gt;Notre Histoire&lt;/h1&gt;&lt;div&gt;Cuarnens Cleaning Services&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;&lt;strong&gt;Le 4 avril 2025&lt;/strong&gt;, une date ordinaire pour la plupart, mais qui restera spéciale pour Achille Gunthart. Ce jour-là, dans le paisible village de Cuarnens, niché au cœur du canton de Vaud, il officialise la naissance de son entreprise : &lt;em&gt;Cuarnens Cleaning Services&lt;/em&gt;, un service de lavage de voitures unique en son genre.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Une idée qui prend racine&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;Depuis longtemps, Achille nourrit l’envie d’entreprendre. Passionné d’automobiles, il a toujours été sensible à l’importance de l’entretien et du soin apporté aux véhicules. Mais ce n’est pas seulement sa passion qui l’amène à créer son entreprise : c’est aussi une observation du quotidien.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;À Cuarnens, petit village entouré de collines et de champs, les habitants aiment leurs voitures. Elles sont essentielles, que ce soit pour rejoindre Lausanne, Morges ou Yverdon, ou simplement pour leurs activités locales. Pourtant, lorsqu’il s’agit de les entretenir, la tâche se complique : les stations de lavage les plus proches se trouvent à plusieurs kilomètres, et elles ne proposent que des services automatiques, impersonnels, souvent peu respectueux de l’environnement.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;Achille se dit alors : « Et si j’apportais une solution locale, pratique et de qualité ? »&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Le projet prend forme&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;Offrir un &lt;strong&gt;lavage à la main&lt;/strong&gt;, minutieux, qui redonne aux voitures leur éclat.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;Utiliser des &lt;strong&gt;produits biodégradables&lt;/strong&gt;, limitant l’impact écologique.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;Proposer un &lt;strong&gt;service mobile&lt;/strong&gt;, à domicile ou sur rendez-vous au village.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Le grand départ&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;Après plusieurs semaines de préparation, Achille dépose officiellement les statuts de l’entreprise le 4 avril 2025. Les premiers clients — voisins et amis — sont vite conquis par la qualité du travail et la philosophie de l’entreprise.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Bouche-à-oreille et confiance&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;Le succès se propage rapidement grâce au bouche-à-oreille. Les habitants apprécient de soutenir une initiative locale et l’approche écologique.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Une entreprise à taille humaine&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;Cuarnens Cleaning Services incarne la proximité, la qualité et le respect de l’environnement. L’aventure ne fait que commencer.&lt;/p&gt;`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const sections = {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'models-intro': ()=&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Nos Modèles&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;Choisissez un modèle dans le menu secondaire pour voir sa vidéo.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="thumb" onclick="document.getElementById('sectionContainer').innerHTML = sections['model-rs3']()"&gt;&lt;img src="./assets/audi-rs3.png" alt="Audi RS3"&gt;&lt;span&gt;Audi RS3&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="thumb" onclick="document.getElementById('sectionContainer').innerHTML = sections['model-rs6']()"&gt;&lt;img src="./assets/audi-rs6.png" alt="Audi RS6"&gt;&lt;span&gt;Audi RS6&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>`,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'model-rs3': ()=&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Audi RS3 — Vidéo&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="video-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;video controls playsinline&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;source src="./assets/video-rs3-sportback.mp4" type="video/mp4" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/video&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>`,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'model-rs6': ()=&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Audi RS6 — Vidéo&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="video-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;video controls playsinline&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;source src="./assets/video-rs6-performance-avant.mp4" type="video/mp4" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/video&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>`,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'story': ()=&gt; storyText,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'services': ()=&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Nos Services&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;img src="./assets/rs3.png" alt="Service RS3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;img src="./assets/rs4.png" alt="Service RS4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;img src="./assets/rs6.png" alt="Service RS6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>`,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'plans': ()=&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Nos Formules&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;img src="./assets/nos-prix.png" alt="Nos Prix" style="width:100%;height:auto;border-radius:16px;border:1px solid rgba(255,255,255,.1)"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>`,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'booking': ()=&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Réservation&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;Contact direct : &lt;a href="mailto:cuarnens.cleaning.services@gmail.com"&gt;cuarnens.cleaning.services@gmail.com&lt;/a&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;form id="bookingForm" onsubmit="sendEmail(event)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="field"&gt;&lt;label&gt;Nom :&lt;/label&gt;&lt;input required name="nom" placeholder="Votre nom"/&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="field"&gt;&lt;label&gt;Email :&lt;/label&gt;&lt;input required type="email" name="email" placeholder="vous@exemple.com"/&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="field"&gt;&lt;label&gt;Modèle de Voiture :&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;select name="modele" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="RS3"&gt;Audi RS3&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="RS4"&gt;Audi RS4&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="RS6"&gt;Audi RS6&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button class="btn" type="submit"&gt;Envoyer&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="footer-note"&gt;L’envoi ouvre votre application e-mail et préremplit le message.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>`,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'shop': ()=&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Shop&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;img src="./assets/t-shirt-blanc.png" alt="T-Shirt blanc"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;img src="./assets/t-shirt-noir.png" alt="T-Shirt noir"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;img src="./assets/sweat-blanc.png" alt="Sweat blanc"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;img src="./assets/sweat-noire.png" alt="Sweat noire"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;img src="./assets/jaquette-blanche.png" alt="Jaquette blanche"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;img src="./assets/jaquette-noire.png" alt="Jaquette noire"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;img src="./assets/maillot-de-bain-blanc.png" alt="Maillot de bain blanc"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;img src="./assets/maillot-de-bain-noire.png" alt="Maillot de bain noire"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="prices"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Liste des prix&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;T-Shirt blanc et noir : &lt;strong&gt;30 CHF&lt;/strong&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Sweat blanc et noir : &lt;strong&gt;40 CHF&lt;/strong&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Jaquette blanche et noire : &lt;strong&gt;60 CHF&lt;/strong&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Maillot de bain blanc et noir : &lt;strong&gt;20 CHF&lt;/strong&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>`</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Mailto</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.sendEmail = function(e){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const f = e.target;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const nom = encodeURIComponent(f.nom.value.trim());</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const subject = encodeURIComponent(`Réservation – ${nom}`);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const body = encodeURIComponent(</p>
+<p class="p1"><span class="Apple-converted-space">        </span>`Bonjour Cuarnens Cleaning Services,%0D%0A%0D%0A`+</p>
+<p class="p1"><span class="Apple-converted-space">        </span>`Je souhaite réserver un lavage pour le modèle: ${encodeURIComponent(f.modele.value)}.%0D%0A`+</p>
+<p class="p1"><span class="Apple-converted-space">        </span>`Mon nom: ${nom}%0D%0A`+</p>
+<p class="p1"><span class="Apple-converted-space">        </span>`Mon e-mail: ${encodeURIComponent(f.email.value.trim())}%0D%0A`+</p>
+<p class="p1"><span class="Apple-converted-space">        </span>`%0D%0AMerci et à bientôt !`</p>
+<p class="p1"><span class="Apple-converted-space">      </span>);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>window.location.href = `mailto:cuarnens.cleaning.services@gmail.com?subject=${subject}&amp;body=${body}`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
